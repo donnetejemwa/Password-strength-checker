@@ -1,2 +1,27 @@
 # Password-strength-checker
-A python based password strngth checker that evaluates the level of security ba password holds based on length, character variety, common password patterns and repetion of characters. it provides a strength rating as well as recommendations to help users create strong passwords. Uses secure input to ensure passwords are never displayed or stored. 
+A python based password strength checker that evaluates the level of security a password holds based on length, character variety, common password patterns and repetition of characters. it provides a strength rating as well as recommendations to help users create strong passwords. Uses secure input to ensure passwords are never displayed or stored.
+
+
+## Features
+ 
+- Password input using Python’s getpass module
+- Checks for uppercase letters
+- Checks for lowercase letters
+- Checks for numerical digits
+- Checks for special characters
+- Evaluates password strength based on the criteria met
+- Provides recommendations for improving password security
+
+## Technologies Used
+
+- Python 3
+- getpass – for password input
+- string – for accessing predefined character sets
+
+## How to Run
+
+1. Clone this repository:
+
+3. Navigate to the project directory
+4. Run the Python file:
+   python password_checker.py

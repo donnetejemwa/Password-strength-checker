@@ -21,7 +21,7 @@ A python based password strength checker that evaluates the level of security a 
 ## How to Run
 
 1. Clone this repository:
-
+  https://github.com/donnetejemwa/Password-strength-checker.git
 3. Navigate to the project directory
 4. Run the Python file:
    python password_checker.py

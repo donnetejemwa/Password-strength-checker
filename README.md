@@ -20,7 +20,7 @@ A python based password strength checker that evaluates the level of security a 
 
 ## Future Improvements
 
--Improve password strength evaluation. My program does not detect some weak passwords that pass every rule such as the folowing alphabet run: Abcdefghijk1!
+-Improve password strength evaluation. My program does not detect some weak passwords that pass every rule such as the folowing alphabet run: Abcdefghijk1!.
 -Display password length visually. Instead of seeing a blank space as the user enters the password, I could represent each character as an asterik for instance. 
 
 ## How to Run
